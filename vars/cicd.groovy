@@ -16,5 +16,5 @@ def gitdownload2(repo)
 }
 def executeseliniun(jobname)
 {
- sh 'java -jar /var/lib/jenkins/workspace/${jobname}/testing.jar'
+ sh "java -jar /var/lib/jenkins/workspace/${jobname}/testing.jar"
 }
