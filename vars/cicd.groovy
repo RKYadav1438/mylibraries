@@ -12,7 +12,7 @@ def tomcatdeployement(jobname,ip,context)
 }
 def gitdownload2(repo)
 {
- git "https://github.com/intelliqittrainings/FunctionalTesting.git"
+ git "https://github.com/intelliqittrainings/${repo}.git"
 }
 def executeseliniun(jobname)
 {
